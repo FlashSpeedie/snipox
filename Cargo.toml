@@ -1,0 +1,28 @@
+[package]
+name = "snipox"
+version = "0.1.0"
+edition = "2024"
+authors = ["Siddharth Pandit"]
+description = "Take a screenshot, mark it up, copy or save it."
+license = "MIT"
+repository = "https://github.com/FlashSpeedie/snipox"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["accesskit", "default_fonts", "glow"] }
+ab_glyph = "0.2"
+arboard = { version = "3.7", default-features = false, features = ["image-data"] }
+epaint_default_fonts = "0.38"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+rfd = "0.18"
+xcap = { version = "0.11", default-features = false }
+
+[dev-dependencies]
+egui_kittest = { version = "0.38", default-features = false }
+tempfile = "3"
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+lto = "thin"
+strip = true
