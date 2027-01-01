@@ -42,6 +42,17 @@ cargo build --release
 cargo test --workspace
 ```
 
+## Measured speed
+
+| | |
+|---|---|
+| Window is visible after | 0.6 seconds |
+| Memory after 5 seconds | 30 MB |
+| Program | 9.2 MB |
+| Download | 3.9 MB |
+
+Version 0.1.0 from the Releases page, on a 2015 laptop processor (Intel i7-6820HQ) with Windows 11. The time is the middle of 5 starts; the very first start took longer. Memory is the middle of 3.
+
 ## Honest limits
 
 - No global hotkey: open Snipox first, then press **New snip**.
